@@ -4,6 +4,7 @@ LLVM execution engine wrapper
 core member:
 
 * std::unique_ptr<LLVMTypes> types_
+
   manages the arrow ,llvm data type mappings
 
 * std::unique_ptr<llvm::IRBuilder> ir_builder_
