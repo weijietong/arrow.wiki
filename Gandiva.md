@@ -12,4 +12,12 @@ core member:
 * llvm::Module* module_
 * std::unique_ptr<llvm::ExecutionEngine> execution_engine_
 
+### gdv_function_stubs.h 
+
+defintion stub functions which can be accessed from LLVM. The stub functions will be registered in the llvm::ExecutionEngine.
+
+
+
+
+
 
