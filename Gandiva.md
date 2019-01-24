@@ -1,0 +1,14 @@
+### gandiva::Engine
+
+LLVM execution engine wrapper
+core member:
+
+* std::unique_ptr<LLVMTypes> types_
+  manages the arrow ,llvm data type mappings
+
+* std::unique_ptr<llvm::IRBuilder> ir_builder_
+* std::unique_ptr<llvm::LLVMContext> context_
+* llvm::Module* module_
+* std::unique_ptr<llvm::ExecutionEngine> execution_engine_
+
+
