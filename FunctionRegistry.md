@@ -4,7 +4,7 @@
   static std::vector<NativeFunction> pc_registry_;
   static SignatureMap pc_registry_map_;
 
-### registered function defition
+### header files registered function definition
 >
 #include "gandiva/function_registry.h"
 #include "gandiva/function_registry_arithmetic.h"
